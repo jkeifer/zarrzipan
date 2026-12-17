@@ -10,8 +10,10 @@ measured.
 
 ## Usage
 
-Zarrzipan includes a little CLI tool. Configure your arrays and jobs in a
-yaml file as demonstrated in [zarrzipan.yaml](zarrzipan.yaml) and then run:
+Zarrzipan includes a little CLI tool. Its dependencies are in the `cli` extra
+(`pip install 'zarrzipan[cli]'`), which `uv sync` installs in a checkout of
+this repo. Configure your arrays and jobs in a yaml file as demonstrated in
+[zarrzipan.yaml](zarrzipan.yaml) and then run:
 
 ```bash
 uv run zarrzipan compare | uv run zarrzipan render
