@@ -17,6 +17,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 
+- CLI dependencies are now the `cli` extra the v0.1.0 notes describe, not a
+  dependency group, so `zarrzipan` runs after `pip install 'zarrzipan[cli]'`
+  and after a plain `uv sync`
+
 ### Security
 
 ## [v0.1.0] - 2025-08-04
